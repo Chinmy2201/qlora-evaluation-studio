@@ -1,7 +1,7 @@
 # Project Progress — LLM Fine-Tuning & Evaluation Workbench (`qlora-evaluation-studio`)
 
 ## Current Status
-- **Active Milestone:** Milestone 9 — Git preparation and GitHub upload (in progress; awaiting Git init & push)
+- **Active Milestone:** Milestone 10 — Hugging Face Static Space deployment (in progress; awaiting Space creation & push)
 - **Last Updated:** 2026-12-31
 
 ## Completed Milestones
@@ -38,8 +38,10 @@
   - Updated `README.md` with Hugging Face Static Space YAML front matter (`sdk: static`, `app_file: index.html`), honest scope, setup, test, and deployment instructions.
   - Created `docs/architecture.md`, `docs/evaluation-protocol.md`, `docs/limitations.md`, and `docs/demo-script.md`.
   - Verified `npm test` passes (`37/37` tests).
-- [ ] Milestone 9 — Git preparation and GitHub upload (in progress)
-- [ ] Milestone 10 — Hugging Face Static Space deployment
+- [x] **Milestone 9 — Git preparation and GitHub upload**
+  - Updated `.gitignore` to exclude original Python/FastAPI bundle files and sensitive/temp artifacts.
+  - Initialized Git on `main`, committed 26 clean static workbench files (`96e3228`), created public GitHub repo `https://github.com/Chinmy2201/qlora-evaluation-studio`, and verified `origin` remote.
+- [ ] Milestone 10 — Hugging Face Static Space deployment (in progress)
 - [ ] Milestone 11 — Final deployed verification
 
 ## Changed / Created Files
