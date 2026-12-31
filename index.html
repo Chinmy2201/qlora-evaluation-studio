@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101820">
+    <meta name="description" content="A static client-side workbench for planning LLM fine-tuning and evaluation workflows.">
+    <title>LLM Fine-Tuning &amp; Evaluation Workbench</title>
+    <link rel="stylesheet" href="./static/css/app.css">
+    <script type="module" src="./static/js/app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./index.html" aria-label="Workbench home">
+          <span class="brand-mark" aria-hidden="true">Q</span>
+          <span class="brand-copy">
+            <span class="brand-kicker">QLORA EVALUATION STUDIO</span>
+            <span class="brand-name">Workbench</span>
+          </span>
+        </a>
+        <div class="topbar-meta">
+          <span class="environment-label"><span class="environment-dot" aria-hidden="true"></span>Local workspace</span>
+          <span class="version-label">Foundation · v0.1</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-intro" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">MODEL DEVELOPMENT WORKFLOW</p>
+            <h1 id="page-title">LLM Fine-Tuning &amp; Evaluation Workbench</h1>
+            <p class="page-summary">A practical workspace for organizing evaluation, configuration, and experiment planning.</p>
+          </div>
+          <aside class="scope-notice" aria-label="Application scope">
+            <span class="scope-icon" aria-hidden="true">i</span>
+            <p><strong>Static Client-Side Workbench</strong><br>No Live Model Inference or GPU Training</p>
+          </aside>
+        </section>
+
+        <nav class="workspace-nav" aria-label="Workbench views">
+          <div class="tab-list" role="tablist" aria-label="Workbench sections">
+            <button class="tab-button" id="tab-overview" type="button" role="tab" aria-selected="true" aria-controls="panel-overview" tabindex="0">Workflow Overview</button>
+            <button class="tab-button" id="tab-evaluation" type="button" role="tab" aria-selected="false" aria-controls="panel-evaluation" tabindex="-1">Evaluation Studio &amp; Arena</button>
+            <button class="tab-button" id="tab-qlora" type="button" role="tab" aria-selected="false" aria-controls="panel-qlora" tabindex="-1">QLoRA Config Builder</button>
+            <button class="tab-button" id="tab-memory" type="button" role="tab" aria-selected="false" aria-controls="panel-memory" tabindex="-1">Hardware Memory Auditor</button>
+            <button class="tab-button" id="tab-experiments" type="button" role="tab" aria-selected="false" aria-controls="panel-experiments" tabindex="-1">Dataset &amp; Experiments</button>
+          </div>
+        </nav>
+
+        <section class="workspace" aria-label="Workbench content">
+          <section class="view-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">YOUR WORKFLOW</p>
+                <h2>Workflow Overview</h2>
+                <p class="panel-description">A five-step path from task definition to an informed model decision. This overview organizes the work; it does not run training or inference.</p>
+              </div>
+              <span class="status-badge status-neutral">Planning workspace</span>
+            </div>
+
+            <ol class="workflow-steps">
+              <li><button class="workflow-step" type="button" data-target-tab="tab-experiments"><span class="step-number">01</span><span><strong>Prepare data</strong><small>Curate examples and preview splits</small></span></button></li>
+              <li><button class="workflow-step" type="button" data-target-tab="tab-evaluation"><span class="step-number">02</span><span><strong>Set a baseline</strong><small>Choose tasks and reference outputs</small></span></button></li>
+              <li><button class="workflow-step" type="button" data-target-tab="tab-qlora"><span class="step-number">03</span><span><strong>Plan fine-tuning</strong><small>Draft QLoRA parameters and budget</small></span></button></li>
+              <li><button class="workflow-step" type="button" data-target-tab="tab-evaluation"><span class="step-number">04</span><span><strong>Evaluate outputs</strong><small>Compare user-provided responses</small></span></button></li>
+              <li><button class="workflow-step" type="button" data-target-tab="tab-experiments"><span class="step-number">05</span><span><strong>Review experiments</strong><small>Record findings and next steps</small></span></button></li>
+            </ol>
+
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">MODULES</p>
+                <h3>Workbench status</h3>
+              </div>
+              <span class="muted-label">Foundation milestone</span>
+            </div>
+            <div class="module-grid">
+              <button class="module-card module-card-action" type="button" data-target-tab="tab-evaluation">
+                <span class="card-index">01 / EVALUATION</span>
+                <h3>Evaluation Studio &amp; Arena</h3>
+                <p>Client-side lexical metrics for user-provided outputs.</p>
+                <span class="status-badge status-planned">Open module</span>
+              </button>
+              <button class="module-card module-card-action" type="button" data-target-tab="tab-qlora">
+                <span class="card-index">02 / CONFIGURATION</span>
+                <h3>QLoRA Config Builder</h3>
+                <p>Draft configuration values; no model training is performed.</p>
+                <span class="status-badge status-planned">Open module</span>
+              </button>
+              <button class="module-card module-card-action" type="button" data-target-tab="tab-memory">
+                <span class="card-index">03 / HARDWARE</span>
+                <h3>Hardware Memory Auditor</h3>
+                <p>Planning estimates only, not a hardware compatibility guarantee.</p>
+                <span class="status-badge status-planned">Open module</span>
+              </button>
+              <button class="module-card module-card-action" type="button" data-target-tab="tab-experiments">
+                <span class="card-index">04 / EXPERIMENTS</span>
+                <h3>Dataset &amp; Experiments</h3>
+                <p>Local browser storage only; no server synchronization.</p>
+                <span class="status-badge status-planned">Open module</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="view-panel" id="panel-evaluation" role="tabpanel" aria-labelledby="tab-evaluation" tabindex="0" hidden>
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">OUTPUT REVIEW</p>
+                <h2>Evaluation Studio &amp; Arena</h2>
+                <p class="panel-description">Compare outputs you provide in this browser. No model is called, and these lexical metrics are not a substitute for human or task-specific evaluation.</p>
+              </div>
+              <span class="status-badge status-info">Client-Side Lexical Metrics</span>
+            </div>
+            <div class="placeholder-card" id="benchmark-panel">
+              <span class="placeholder-mark" aria-hidden="true">01</span>
+              <div><h3>Evaluation workspace</h3><p>Evaluation controls and results will be added in a future milestone.</p></div>
+              <span class="status-badge status-neutral">Placeholder</span>
+            </div>
+          </section>
+
+          <section class="view-panel" id="panel-qlora" role="tabpanel" aria-labelledby="tab-qlora" tabindex="0" hidden>
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">FINE-TUNING PLAN</p>
+                <h2>QLoRA Config Builder</h2>
+                <p class="panel-description">Draft and inspect configuration parameters only. This workbench does not launch training, download models, or connect to a GPU.</p>
+              </div>
+              <span class="status-badge status-info">Config &amp; Parameter Estimator Only</span>
+            </div>
+            <div class="placeholder-card" id="qlora-panel">
+              <span class="placeholder-mark" aria-hidden="true">02</span>
+              <div><h3>Configuration workspace</h3><p>Configuration fields and parameter estimates will be added in a future milestone.</p></div>
+              <span class="status-badge status-neutral">Placeholder</span>
+            </div>
+          </section>
+
+          <section class="view-panel" id="panel-memory" role="tabpanel" aria-labelledby="tab-memory" tabindex="0" hidden>
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">RESOURCE PLANNING</p>
+                <h2>Hardware Memory Auditor</h2>
+                <p class="panel-description">Any future memory figures are planning estimates based on entered assumptions, not measurements, guarantees, or hardware detection.</p>
+              </div>
+              <span class="status-badge status-info">Planning Estimate Only</span>
+            </div>
+            <div class="placeholder-card" id="memory-panel">
+              <span class="placeholder-mark" aria-hidden="true">03</span>
+              <div><h3>Memory planning workspace</h3><p>Estimate inputs and assumptions will be added in a future milestone.</p></div>
+              <span class="status-badge status-neutral">Placeholder</span>
+            </div>
+          </section>
+
+          <section class="view-panel" id="panel-experiments" role="tabpanel" aria-labelledby="tab-experiments" tabindex="0" hidden>
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">RESEARCH NOTES</p>
+                <h2>Dataset &amp; Experiments</h2>
+                <p class="panel-description">Future dataset and experiment records will remain in this browser. Clearing browser data may remove locally stored work; nothing is uploaded or synchronized.</p>
+              </div>
+              <span class="status-badge status-info">Local Browser Storage Only</span>
+            </div>
+            <div class="placeholder-card" id="experiments-panel">
+              <span class="placeholder-mark" aria-hidden="true">04</span>
+              <div><h3>Dataset &amp; experiment workspace</h3><p>Local-only record keeping will be added in a future milestone.</p></div>
+              <span class="status-badge status-neutral">Placeholder</span>
+            </div>
+          </section>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>QLoRA Evaluation Studio <span aria-hidden="true">/</span> Static foundation</span>
+        <span>Client-side only · No live inference or training</span>
+      </footer>
+    </div>
+  </body>
+</html>

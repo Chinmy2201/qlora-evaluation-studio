@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.*
+*.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Original Python/FastAPI bundle (kept locally as reference; not published)
+app.py
+demo_cli.py
+requirements.txt
+run.sh
+qlora_engine/
+templates/
+static/css/style.css
+static/js/main.js
+data/benchmark_test_suite.json
